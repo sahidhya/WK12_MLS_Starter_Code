@@ -1,0 +1,11 @@
+# Secrets / credentials - never commit
+gl_project/
+*.pem
+*.ppk
+aws_user*.txt
+ssourl.txt
+.env
+.env.*
+!.env.example
+
+node_modules/
